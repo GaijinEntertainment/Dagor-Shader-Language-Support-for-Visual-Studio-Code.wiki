@@ -19,6 +19,15 @@ The extension uses the [Language Server Protocol](https://microsoft.github.io/la
 
 While the [syntax highlight](https://github.com/GaijinEntertainment/Dagor-Shader-Language-Server/wiki/4.0-%7C-Syntax-highlight), and the [declarative language features](https://github.com/GaijinEntertainment/Dagor-Shader-Language-Server/wiki/4.1-%7C-Declarative-language-features) are part of the client, those files are shared between the different clients, therefore stored in the language server's repository.
 
+## TODO
+
+* **Microsoft** is working on **VS Code**'s [WebAssembly](https://webassembly.org/) support, they already wrote a [blog post](https://code.visualstudio.com/blogs/2023/06/05/vscode-wasm-wasi) and then [another one](https://code.visualstudio.com/blogs/2024/06/07/wasm-part2). about it. They also created a [sample extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.wasm-wasi-core). At the moment the support is experimental and not advised for use in production, but _hopefully_, _soon_ there will be _proper_ **WebAssembly** support for **VS Code**, and we'll be able to run the shader compiler in every platform, and even in the browser.
+* It'd be a good idea to create an advanced mode or something similar, where you can select one specific interval combination. This way it'd be unambiguous which part of the code is executed and which part is not. With a [Webview](https://code.visualstudio.com/api/extension-guides/webview), and the [Webview UI Toolkit](https://code.visualstudio.com/blogs/2021/10/11/webview-ui-toolkit) it is possible do do it.
+* E2E tests only cover **DSHL** macros. It'd be nice to write tests for all the other **DSHL** and **HLSL** language constructs
+* Instead of manually releasing the new version, it'd be nice to create a [CD pipeline](https://code.visualstudio.com/api/working-with-extensions/continuous-integration) that does this for us
+* Usually upgrading the dependencies are trivial, but **ESLint** requires a new configuration format, but there is a [migrator](https://eslint.org/blog/2024/05/eslint-configuration-migrator/)
+
+
 ## Reporting bugs
 
 If you find a bug, create an issue, but please give me as much information as possible. If it's not obvious, what's the cause of the problem, please include the extension's version, **VS Code**'s version, the operating system, create screenshots or videos, or anything that might be helpful.
