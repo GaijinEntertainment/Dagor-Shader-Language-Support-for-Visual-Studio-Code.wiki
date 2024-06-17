@@ -35,5 +35,7 @@ If you find a bug, create an issue, but please give me as much information as po
 ## Useful resources
 
 * [HLSL documentation](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl)
+* [DirectX Shader Compiler Wiki](https://github.com/microsoft/DirectXShaderCompiler/wiki)
+* [DirectX Specs](https://microsoft.github.io/DirectX-Specs/)
 * [VS Code documentation: Extension API](https://code.visualstudio.com/api)
 * [VS Code documentation: Language Server Extension Guide](https://code.visualstudio.com/api/language-extensions/language-server-extension-guide)
